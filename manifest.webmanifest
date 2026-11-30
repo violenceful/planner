@@ -1,0 +1,25 @@
+{
+  "name": "Планер — личный планер",
+  "short_name": "Планер",
+  "description": "Пастельный планер: календарь, неделя, привычки и цели",
+  "lang": "ru",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fff1f5",
+  "theme_color": "#fff0f5",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

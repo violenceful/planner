@@ -1,25 +1,15 @@
 {
-  "name": "Планер — личный планер",
-  "short_name": "Планер",
-  "description": "Пастельный планер: календарь, неделя, привычки и цели",
+  "name": "NEW LEVEL 2027",
+  "short_name": "NEW LEVEL",
+  "description": "Личная система планирования на 6 месяцев",
   "lang": "ru",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#fff1f5",
-  "theme_color": "#fff0f5",
+  "background_color": "#fff8fb",
+  "theme_color": "#fff8fb",
   "icons": [
-    {
-      "src": "./icon-192.png",
-      "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "any"
-    },
-    {
-      "src": "./icon-512.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any"
-    }
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"}
   ]
 }
